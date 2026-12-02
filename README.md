@@ -1,3 +1,4 @@
+
 # Periodic Table Database
 
 A PostgreSQL database containing information about chemical elements.
